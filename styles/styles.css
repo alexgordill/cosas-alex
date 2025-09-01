@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Goldman:wght@400;700&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+font-family: "Goldman", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.menu {
+    list-style-type: none;
+    background-color: rgba(214, 82, 231, 0.836);
+}
+.menuRedesSociales {
+      list-style-type: none;
+    background-color: rgba(28, 140, 214, 0.836);
+}
+
+.MenuMasNoticias {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    margin: 1rem;
+    color: white;
+}
+.MenuMasNoticias ul li a {
+list-style: none;
+display: flex;
+gap: 2rem;
+justify-content: space-between;
+color: white;
+text-decoration: none;
+}
+.MenuMasNoticias ul {
+list-style: none;
+display: flex;
+gap: 2rem;
+justify-content: space-between;
+color: white;
+text-decoration: none;
+}
+
+.menu__item{
+    display: inline-block;
+}
